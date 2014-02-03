@@ -1,0 +1,1 @@
+Welcome to the libSDL2pp wiki!
