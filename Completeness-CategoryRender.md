@@ -1,0 +1,55 @@
+# 2D Accelerated Rendering
+
+| ☑ | Function                       | libSDLpp method(s) / Notes |
+|:-:|--------------------------------|----------------------------|
+| ☑ | SDL_CreateRenderer             | Renderer::Renderer() |
+| ☐ | SDL_CreateSoftwareRenderer     | |
+| ☑ | SDL_CreateTexture              | Texture::Texture() |
+| ☐ | SDL_CreateTextureFromSurface   | |
+| ☐ | SDL_CreateWindowAndRenderer    | |
+| ☑ | SDL_DestroyRenderer            | Renderer::~Renderer() |
+| ☑ | SDL_DestroyTexture             | Texture::~Texture() |
+| ☐ | SDL_GetNumRenderDrivers        | |
+| ☐ | SDL_GetRenderDrawBlendMode     | |
+| ☐ | SDL_GetRenderDrawColor         | |
+| ☐ | SDL_GetRenderDriverInfo        | |
+| ☐ | SDL_GetRenderTarget            | |
+| ☐ | SDL_GetRenderer                | |
+| ☑ | SDL_GetRendererInfo            | Renderer::GetInfo() |
+| ☐ | SDL_GetRendererOutputSize      | |
+| ☐ | SDL_GetTextureAlphaMod         | |
+| ☐ | SDL_GetTextureBlendMode        | |
+| ☐ | SDL_GetTextureColorMod         | |
+| ☐ | SDL_LockTexture                | |
+| ☐ | SDL_QueryTexture               | |
+| ☑ | SDL_RenderClear                | Renderer::Clear() |
+| ☑ | SDL_RenderCopy                 | Renderer::Copy() |
+| ☑ | SDL_RenderCopyEx               | Renderer::Copy() |
+| ☑ | SDL_RenderDrawLine             | Renderer::DrawLine() |
+| ☑ | SDL_RenderDrawLines            | Renderer::DrawLines() |
+| ☑ | SDL_RenderDrawPoint            | Renderer::DrawPoint() |
+| ☑ | SDL_RenderDrawPoints           | Renderer::DrawPoints() |
+| ☑ | SDL_RenderDrawRect             | Renderer::DrawRect() |
+| ☑ | SDL_RenderDrawRects            | Renderer::DrawRects() |
+| ☑ | SDL_RenderFillRect             | Renderer::FillRect() |
+| ☑ | SDL_RenderFillRects            | Renderer::FillRects() |
+| ☐ | SDL_RenderGetClipRect          | |
+| ☐ | SDL_RenderGetLogicalSize       | |
+| ☐ | SDL_RenderGetScale             | |
+| ☐ | SDL_RenderGetViewport          | |
+| ☑ | SDL_RenderPresent              | Renderer::Present() |
+| ☐ | SDL_RenderReadPixels           | |
+| ☐ | SDL_RenderSetClipRect          | |
+| ☑ | SDL_RenderSetLogicalSize       | Renderer::SetLogicalSize() |
+| ☐ | SDL_RenderSetScale             | |
+| ☐ | SDL_RenderSetViewport          | |
+| ☐ | SDL_RenderTargetSupported      | |
+| ☑ | SDL_SetRenderDrawBlendMode     | Renderer::SetDrawBlendMode() |
+| ☑ | SDL_SetRenderDrawColor         | Renderer::SetDrawColor() |
+| ☑ | SDL_SetRenderTarget            | Renderer::SetTarget() |
+| ☑ | SDL_SetTextureAlphaMod         | Texture::SetAlphaMod() |
+| ☑ | SDL_SetTextureBlendMode        | Texture::SetBlendMode() |
+| ☑ | SDL_SetTextureColorMod         | Texture::SetColorMod() |
+| ☐ | SDL_UnlockTexture              | |
+| ☑ | SDL_UpdateTexture              | Texture::Update() |
+| ☐ | SDL_UpdateYUVTexture           | |
