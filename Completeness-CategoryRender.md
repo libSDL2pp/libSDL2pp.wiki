@@ -38,7 +38,7 @@
 | ☐ | SDL_RenderGetScale             | |
 | ☐ | SDL_RenderGetViewport          | |
 | ☑ | SDL_RenderPresent              | Renderer::Present() |
-| ☐ | SDL_RenderReadPixels           | |
+| ☑ | SDL_RenderReadPixels           | Renderer::ReadPixels() |
 | ☐ | SDL_RenderSetClipRect          | |
 | ☑ | SDL_RenderSetLogicalSize       | Renderer::SetLogicalSize() |
 | ☐ | SDL_RenderSetScale             | |
