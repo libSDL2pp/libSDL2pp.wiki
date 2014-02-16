@@ -39,11 +39,11 @@
 | ☐ | SDL_RenderGetViewport          | |
 | ☑ | SDL_RenderPresent              | Renderer::Present() |
 | ☑ | SDL_RenderReadPixels           | Renderer::ReadPixels() |
-| ☐ | SDL_RenderSetClipRect          | |
+| ☑ | SDL_RenderSetClipRect          | Renderer::SetClipRect() |
 | ☑ | SDL_RenderSetLogicalSize       | Renderer::SetLogicalSize() |
-| ☐ | SDL_RenderSetScale             | |
-| ☐ | SDL_RenderSetViewport          | |
-| ☐ | SDL_RenderTargetSupported      | |
+| ☑ | SDL_RenderSetScale             | Renderer::SetScale() |
+| ☑ | SDL_RenderSetViewport          | Renderer::SetViewport() |
+| ☑ | SDL_RenderTargetSupported      | Renderer::TargetSupported() |
 | ☑ | SDL_SetRenderDrawBlendMode     | Renderer::SetDrawBlendMode() |
 | ☑ | SDL_SetRenderDrawColor         | Renderer::SetDrawColor() |
 | ☑ | SDL_SetRenderTarget            | Renderer::SetTarget() |
