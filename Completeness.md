@@ -24,6 +24,8 @@ Note that it's always possible to use native SDL2 functions with SDL2pp, as all 
 
 ## File Abstraction
 
+- [[File I/O Abstraction|Completeness/CategoryIO]]
+
 ## Shared Object Support
 
 ## Platform and CPU Information
