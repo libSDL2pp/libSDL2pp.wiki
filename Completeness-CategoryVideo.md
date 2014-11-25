@@ -2,10 +2,10 @@
 
 | ☑ | Function                       | libSDLpp method(s) / Notes |
 |:-:|--------------------------------|----------------------------|
-| ☑ | SDL_CreateWindow               | Window::Window |
+| ☑ | SDL_CreateWindow               | Window::Window() |
 | ☐ | SDL_CreateWindowAndRenderer    | |
 | ☐ | SDL_CreateWindowFrom           | |
-| ☑ | SDL_DestroyWindow              | Window::~Window |
+| ☑ | SDL_DestroyWindow              | Window::~Window() |
 | ☐ | SDL_DisableScreenSaver         | |
 | ☐ | SDL_EnableScreenSaver          | |
 | ☐ | SDL_GL_BindTexture             | |
