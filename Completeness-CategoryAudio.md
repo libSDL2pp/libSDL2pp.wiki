@@ -6,7 +6,7 @@
 | ☐ | SDL_AudioQuit                  | |
 | ☐ | SDL_BuildAudioCVT              | |
 | ☐ | SDL_ClearQueuedAudio           | |
-| ☐ | SDL_CloseAudio                 | |
+| ☐ | ~~SDL_CloseAudio~~             | legacy |
 | ☐ | SDL_CloseAudioDevice           | |
 | ☐ | SDL_ConvertAudio               | |
 | ☐ | SDL_FreeWAV                    | |
@@ -20,14 +20,14 @@
 | ☐ | SDL_GetQueuedAudioSize         | |
 | ☐ | SDL_LoadWAV                    | |
 | ☐ | SDL_LoadWAV_RW                 | |
-| ☐ | SDL_LockAudio                  | |
+| ☐ | ~~SDL_LockAudio~~              | legacy |
 | ☐ | SDL_LockAudioDevice            | |
-| ☐ | SDL_MixAudio                   | |
+| ☐ | ~~SDL_MixAudio~~               | legacy |
 | ☐ | SDL_MixAudioFormat             | |
-| ☐ | SDL_OpenAudio                  | |
+| ☐ | ~~SDL_OpenAudio~~              | legacy |
 | ☐ | SDL_OpenAudioDevice            | |
-| ☐ | SDL_PauseAudio                 | |
+| ☐ | ~~SDL_PauseAudio~~             | legacy |
 | ☐ | SDL_PauseAudioDevice           | |
 | ☐ | SDL_QueueAudio                 | |
-| ☐ | SDL_UnlockAudio                | |
+| ☐ | ~~SDL_UnlockAudio~~            | legacy |
 | ☐ | SDL_UnlockAudioDevice          | |
