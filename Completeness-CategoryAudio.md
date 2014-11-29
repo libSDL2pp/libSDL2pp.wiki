@@ -9,7 +9,7 @@
 |   | ~~SDL_CloseAudio~~             | legacy |
 | ☑ | SDL_CloseAudioDevice           | AudioDevice::~AudioDevice() |
 | ☐ | SDL_ConvertAudio               | |
-| ☐ | SDL_FreeWAV                    | |
+| ☑ | SDL_FreeWAV                    | Wav::~Wav() |
 | ☐ | SDL_GetAudioDeviceName         | |
 | ☐ | SDL_GetAudioDeviceStatus       | |
 | ☐ | SDL_GetAudioDriver             | |
@@ -18,8 +18,8 @@
 | ☐ | SDL_GetNumAudioDevices         | |
 | ☐ | SDL_GetNumAudioDrivers         | |
 | ☑ | SDL_GetQueuedAudioSize         | AudioDevice::GetQueuedAudioSize() (since SDL-2.0.4) |
-| ☐ | SDL_LoadWAV                    | |
-| ☐ | SDL_LoadWAV_RW                 | |
+| ☑ | SDL_LoadWAV                    | Wav::Wav() |
+| ☑ | SDL_LoadWAV_RW                 | Wav::Wav() |
 |   | ~~SDL_LockAudio~~              | legacy |
 | ☑ | SDL_LockAudioDevice            | AudioDevice::Lock(), AudioDevice::LockHandle::LockHandle() |
 |   | ~~SDL_MixAudio~~               | legacy |
