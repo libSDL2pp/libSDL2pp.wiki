@@ -18,6 +18,8 @@ Note that it's always possible to use native SDL2 functions with SDL2pp, as all 
 
 ## Audio
 
+- [[Audio Device Management, Playing and Recording|Completeness/CategoryAudio]]
+
 ## Threads
 
 ## Timers
