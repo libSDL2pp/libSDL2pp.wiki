@@ -2,11 +2,11 @@
 
 | ☑ | Function                       | libSDLpp method(s) / Notes |
 |:-:|--------------------------------|----------------------------|
-| ☐ | ~~SDL_AudioInit~~              | internal function |
-| ☐ | ~~SDL_AudioQuit~~              | internal function |
+|   | ~~SDL_AudioInit~~              | internal function |
+|   | ~~SDL_AudioQuit~~              | internal function |
 | ☐ | SDL_BuildAudioCVT              | |
 | ☑ | SDL_ClearQueuedAudio           | AudioDevice::ClearQueuedAudio() (since SDL-2.0.4) |
-| ☐ | ~~SDL_CloseAudio~~             | legacy |
+|   | ~~SDL_CloseAudio~~             | legacy |
 | ☑ | SDL_CloseAudioDevice           | AudioDevice::~AudioDevice() |
 | ☐ | SDL_ConvertAudio               | |
 | ☐ | SDL_FreeWAV                    | |
@@ -20,14 +20,14 @@
 | ☑ | SDL_GetQueuedAudioSize         | AudioDevice::GetQueuedAudioSize() (since SDL-2.0.4) |
 | ☐ | SDL_LoadWAV                    | |
 | ☐ | SDL_LoadWAV_RW                 | |
-| ☐ | ~~SDL_LockAudio~~              | legacy |
+|   | ~~SDL_LockAudio~~              | legacy |
 | ☑ | SDL_LockAudioDevice            | AudioDevice::Lock(), AudioDevice::LockHandle::LockHandle() |
-| ☐ | ~~SDL_MixAudio~~               | legacy |
+|   | ~~SDL_MixAudio~~               | legacy |
 | ☐ | SDL_MixAudioFormat             | |
-| ☐ | ~~SDL_OpenAudio~~              | legacy |
+|   | ~~SDL_OpenAudio~~              | legacy |
 | ☑ | SDL_OpenAudioDevice            | AudioDevice::AudioDevice() |
-| ☐ | ~~SDL_PauseAudio~~             | legacy |
+|   | ~~SDL_PauseAudio~~             | legacy |
 | ☑ | SDL_PauseAudioDevice           | AudioDevice::Pause() |
 | ☑ | SDL_QueueAudio                 | AudioDevice::QueueAudio() (since SDL-2.0.4) |
-| ☐ | ~~SDL_UnlockAudio~~            | legacy |
+|   | ~~SDL_UnlockAudio~~            | legacy |
 | ☑ | SDL_UnlockAudioDevice          | AudioDevice::LockHandle::~LockHandle() |
