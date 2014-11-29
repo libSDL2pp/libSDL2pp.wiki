@@ -11,9 +11,9 @@
 | ☐ | SDL_ConvertAudio               | |
 | ☑ | SDL_FreeWAV                    | Wav::~Wav() |
 | ☐ | SDL_GetAudioDeviceName         | |
-| ☐ | SDL_GetAudioDeviceStatus       | |
+| ☑ | SDL_GetAudioDeviceStatus       | AudioDevice::GetStatus() |
 | ☐ | SDL_GetAudioDriver             | |
-| ☐ | SDL_GetAudioStatus             | |
+|   | SDL_GetAudioStatus             | legacy |
 | ☐ | SDL_GetCurrentAudioDriver      | |
 | ☐ | SDL_GetNumAudioDevices         | |
 | ☐ | SDL_GetNumAudioDrivers         | |
