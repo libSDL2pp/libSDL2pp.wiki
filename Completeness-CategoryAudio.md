@@ -1,7 +1,7 @@
 # Audio Device Management and Audio Playback
 
-| ☑ | Function                       | libSDLpp method(s) / Notes |
-|:-:|--------------------------------|----------------------------|
+| ☑ | Function                       | libSDL2pp method(s) / Notes |
+|:-:|--------------------------------|-----------------------------|
 |   | ~~SDL_AudioInit~~              | internal function |
 |   | ~~SDL_AudioQuit~~              | internal function |
 | ☐ | SDL_BuildAudioCVT              | |

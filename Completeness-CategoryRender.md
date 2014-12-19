@@ -1,7 +1,7 @@
 # 2D Accelerated Rendering
 
-| ☑ | Function                       | libSDLpp method(s) / Notes |
-|:-:|--------------------------------|----------------------------|
+| ☑ | Function                       | libSDL2pp method(s) / Notes |
+|:-:|--------------------------------|-----------------------------|
 | ☑ | SDL_CreateRenderer             | Renderer::Renderer() |
 | ☐ | SDL_CreateSoftwareRenderer     | |
 | ☑ | SDL_CreateTexture              | Texture::Texture() |

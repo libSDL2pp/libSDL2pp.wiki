@@ -1,7 +1,7 @@
 # Display and Window Management
 
-| ☑ | Function                       | libSDLpp method(s) / Notes |
-|:-:|--------------------------------|----------------------------|
+| ☑ | Function                       | libSDL2pp method(s) / Notes |
+|:-:|--------------------------------|-----------------------------|
 | ☑ | SDL_CreateWindow               | Window::Window() |
 | ☐ | SDL_CreateWindowAndRenderer    | |
 | ☐ | SDL_CreateWindowFrom           | |

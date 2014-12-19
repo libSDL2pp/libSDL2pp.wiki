@@ -1,7 +1,7 @@
 # Initialization and Shutdown
 
-| ☑ | Function                       | libSDLpp method(s) / Notes |
-|:-:|--------------------------------|----------------------------|
+| ☑ | Function                       | libSDL2pp method(s) / Notes |
+|:-:|--------------------------------|-----------------------------|
 | ☑ | SDL_Init                       | SDL::SDL() |
 | ☑ | SDL_InitSubSystem              | SDL::InitSubSystem() |
 | ☑ | SDL_Quit                       | SDL::~SDL() |

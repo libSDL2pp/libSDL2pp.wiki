@@ -1,7 +1,7 @@
 # File I/O Abstraction
 
-| ☑ | Function                       | libSDLpp method(s) / Notes |
-|:-:|--------------------------------|----------------------------|
+| ☑ | Function                       | libSDL2pp method(s) / Notes |
+|:-:|--------------------------------|-----------------------------|
 | ☑ | SDL_AllocRW                    | RWops::RWops(CustomRWops) |
 | ☑ | SDL_FreeRW                     | RWops::~RWops() |
 | ☑ | SDL_RWFromConstMem             | RWops::FromConstMem() |
