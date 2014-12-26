@@ -53,28 +53,28 @@
 | ☐ | SDL_GetWindowSurface           | |
 | ☐ | SDL_GetWindowTitle             | |
 | ☐ | SDL_GetWindowWMInfo            | |
-| ☐ | SDL_HideWindow                 | |
+| ☑ | SDL_HideWindow                 | Window::Hide() |
 | ☐ | SDL_IsScreenSaverEnabled       | |
-| ☐ | SDL_MaximizeWindow             | |
-| ☐ | SDL_MinimizeWindow             | |
-| ☐ | SDL_RaiseWindow                | |
-| ☐ | SDL_RestoreWindow              | |
+| ☑ | SDL_MaximizeWindow             | Window::Maximize() |
+| ☑ | SDL_MinimizeWindow             | Window::Minimize() |
+| ☑ | SDL_RaiseWindow                | Window::Raise()|
+| ☑ | SDL_RestoreWindow              | Window::Restore() |
 | ☐ | SDL_SetWindowBordered          | |
 | ☐ | SDL_SetWindowBrightness        | |
 | ☐ | SDL_SetWindowData              | |
 | ☐ | SDL_SetWindowDisplayMode       | |
-| ☐ | SDL_SetWindowFullscreen        | |
+| ☑ | SDL_SetWindowFullscreen        | Window::SetFullscreen() |
 | ☐ | SDL_SetWindowGammaRamp         | |
 | ☐ | SDL_SetWindowGrab              | |
 | ☐ | SDL_SetWindowIcon              | |
 | ☐ | SDL_SetWindowMaximumSize       | |
 | ☐ | SDL_SetWindowMinimumSize       | |
 | ☐ | SDL_SetWindowPosition          | |
-| ☐ | SDL_SetWindowSize              | |
+| ☑ | SDL_SetWindowSize              | Window::SetSize() |
 | ☑ | SDL_SetWindowTitle             | Window::SetTitle() |
 | ☐ | SDL_ShowMessageBox             | |
 | ☐ | SDL_ShowSimpleMessageBox       | |
-| ☐ | SDL_ShowWindow                 | |
+| ☑ | SDL_ShowWindow                 | Window::Show() |
 | ☐ | SDL_UpdateWindowSurface        | |
 | ☐ | SDL_UpdateWindowSurfaceRects   | |
 | ☐ | SDL_VideoInit                  | |
