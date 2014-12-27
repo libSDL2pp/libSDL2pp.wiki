@@ -11,6 +11,8 @@ Note that it's always possible to use native SDL2 functions with SDL2pp, as all 
 
 - [[Display and Window Management|Completeness/CategoryVideo]]
 - [[2D Accelerated Rendering|Completeness/CategoryRender]]
+- [[Rectangle Functions|Completeness/CategoryRect]]
+- [[Surface Creation and Simple Drawing|Completeness/CategorySurface]]
 
 ## Input Events
 
