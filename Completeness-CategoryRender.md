@@ -33,10 +33,10 @@
 | ☑ | SDL_RenderDrawRects            | Renderer::DrawRects() |
 | ☑ | SDL_RenderFillRect             | Renderer::FillRect() |
 | ☑ | SDL_RenderFillRects            | Renderer::FillRects() |
-| ☐ | SDL_RenderGetClipRect          | |
-| ☐ | SDL_RenderGetLogicalSize       | |
-| ☐ | SDL_RenderGetScale             | |
-| ☐ | SDL_RenderGetViewport          | |
+| ☑ | SDL_RenderGetClipRect          | Renderer::GetClipRect() |
+| ☑ | SDL_RenderGetLogicalSize       | Renderer::GetLogicalSize(), Renderer::GetLogicalWidth(), Renderer::GetLogicalHeight() |
+| ☑ | SDL_RenderGetScale             | Renderer::GetScale(), Renderer::GetXScale(), Renderer::GetYScale() |
+| ☑ | SDL_RenderGetViewport          | Renderer::GetViewport() |
 | ☑ | SDL_RenderPresent              | Renderer::Present() |
 | ☑ | SDL_RenderReadPixels           | Renderer::ReadPixels() |
 | ☑ | SDL_RenderSetClipRect          | Renderer::SetClipRect() |
