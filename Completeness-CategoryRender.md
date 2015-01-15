@@ -10,8 +10,8 @@
 | ☑ | SDL_DestroyRenderer            | Renderer::~Renderer() |
 | ☑ | SDL_DestroyTexture             | Texture::~Texture() |
 | ☐ | SDL_GetNumRenderDrivers        | |
-| ☐ | SDL_GetRenderDrawBlendMode     | |
-| ☐ | SDL_GetRenderDrawColor         | |
+| ☑ | SDL_GetRenderDrawBlendMode     | Renderer::GetDrawBlendMode() |
+| ☑ | SDL_GetRenderDrawColor         | Renderer::GetDrawColor() |
 | ☐ | SDL_GetRenderDriverInfo        | |
 | ☐ | SDL_GetRenderTarget            | |
 | ☐ | SDL_GetRenderer                | |
