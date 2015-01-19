@@ -3,10 +3,10 @@
 | ☑ | Function                       | libSDL2pp method(s) / Notes |
 |:-:|--------------------------------|-----------------------------|
 | ☐ | SDL_EnclosePoints              | |
-| ☐ | SDL_HasIntersection            | |
-| ☐ | SDL_IntersectRect              | |
-| ☐ | SDL_IntersectRectAndLine       | |
-| ☐ | SDL_PointInRect                | |
+| ☑ | SDL_HasIntersection            | Rect::Intersects() |
+| ☑ | SDL_IntersectRect              | Rect::Intersect(), Rect::GetIntersection() |
+| ☑ | SDL_IntersectRectAndLine       | Rect::IntersectLine() |
+| ☑ | SDL_PointInRect                | Rect::Contains() |
 | ☐ | SDL_RectEmpty                  | |
-| ☐ | SDL_RectEquals                 | |
-| ☐ | SDL_UnionRect                  | |
+| ☑ | SDL_RectEquals                 | Rect::operator==() |
+| ☑ | SDL_UnionRect                  | Rect::GetUnion(), Rect::Union() |
