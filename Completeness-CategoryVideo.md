@@ -38,9 +38,9 @@
 | ☐ | SDL_GetVideoDriver             | |
 | ☑ | SDL_GetWindowBrightness        | Window::GetBrightness() |
 | ☐ | SDL_GetWindowData              | |
-| ☐ | SDL_GetWindowDisplayIndex      | |
-| ☐ | SDL_GetWindowDisplayMode       | |
-| ☐ | SDL_GetWindowFlags             | |
+| ☑ | SDL_GetWindowDisplayIndex      | Window::GetDisplayIndex() |
+| ☑ | SDL_GetWindowDisplayMode       | Window::GetDisplayMode() |
+| ☑ | SDL_GetWindowFlags             | Window::GetFlags() |
 | ☐ | SDL_GetWindowFromID            | |
 | ☐ | SDL_GetWindowGammaRamp         | |
 | ☑ | SDL_GetWindowGrab              | Window::GetGrab() |
