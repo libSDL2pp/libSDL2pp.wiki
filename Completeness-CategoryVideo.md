@@ -59,14 +59,14 @@
 | ☑ | SDL_MinimizeWindow             | Window::Minimize() |
 | ☑ | SDL_RaiseWindow                | Window::Raise()|
 | ☑ | SDL_RestoreWindow              | Window::Restore() |
-| ☐ | SDL_SetWindowBordered          | |
+| ☑ | SDL_SetWindowBordered          | Window::SetBordered() |
 | ☑ | SDL_SetWindowBrightness        | Window::SetBrightness() |
 | ☐ | SDL_SetWindowData              | |
 | ☐ | SDL_SetWindowDisplayMode       | |
 | ☑ | SDL_SetWindowFullscreen        | Window::SetFullscreen() |
 | ☐ | SDL_SetWindowGammaRamp         | |
 | ☑ | SDL_SetWindowGrab              | Window::SetGrab() |
-| ☐ | SDL_SetWindowIcon              | |
+| ☑ | SDL_SetWindowIcon              | Window::SetIcon() |
 | ☑ | SDL_SetWindowMaximumSize       | Window::SetMaximumSize() |
 | ☑ | SDL_SetWindowMinimumSize       | Window::SetMinimumSize() |
 | ☑ | SDL_SetWindowPosition          | Window::SetPosition() |
