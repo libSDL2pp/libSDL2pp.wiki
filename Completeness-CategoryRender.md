@@ -6,15 +6,15 @@
 | ☐ | SDL_CreateSoftwareRenderer     | |
 | ☑ | SDL_CreateTexture              | Texture::Texture() |
 | ☑ | SDL_CreateTextureFromSurface   | Texture::Texture() |
-| ☐ | SDL_CreateWindowAndRenderer    | |
+|   | ~~SDL_CreateWindowAndRenderer~~ | redundant |
 | ☑ | SDL_DestroyRenderer            | Renderer::~Renderer() |
 | ☑ | SDL_DestroyTexture             | Texture::~Texture() |
-| ☐ | SDL_GetNumRenderDrivers        | non-oo |
+|   | ~~SDL_GetNumRenderDrivers~~    | non-oo |
 | ☑ | SDL_GetRenderDrawBlendMode     | Renderer::GetDrawBlendMode() |
 | ☑ | SDL_GetRenderDrawColor         | Renderer::GetDrawColor() |
-| ☐ | SDL_GetRenderDriverInfo        | non-oo |
-| ☐ | SDL_GetRenderTarget            | breaks incapsulation |
-| ☐ | SDL_GetRenderer                | breaks incapsulation |
+|   | ~~SDL_GetRenderDriverInfo~~    | non-oo |
+| ☐ | SDL_GetRenderTarget            | breaks encapsulation |
+| ☐ | SDL_GetRenderer                | breaks encapsulation |
 | ☑ | SDL_GetRendererInfo            | Renderer::GetInfo() |
 | ☑ | SDL_GetRendererOutputSize      | Renderer::GetOutputSize(), Renderer::GetOutputWidth(), Renderer::GetOutputHeight() |
 | ☑ | SDL_GetTextureAlphaMod         | Texture::GetAlphaMod() |

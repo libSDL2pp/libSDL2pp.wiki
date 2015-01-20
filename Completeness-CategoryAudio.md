@@ -13,10 +13,10 @@
 | ☐ | SDL_GetAudioDeviceName         | |
 | ☑ | SDL_GetAudioDeviceStatus       | AudioDevice::GetStatus() |
 | ☐ | SDL_GetAudioDriver             | |
-|   | SDL_GetAudioStatus             | legacy |
-| ☐ | SDL_GetCurrentAudioDriver      | |
-| ☐ | SDL_GetNumAudioDevices         | |
-| ☐ | SDL_GetNumAudioDrivers         | |
+|   | ~~SDL_GetAudioStatus~~         | legacy |
+|   | ~~SDL_GetCurrentAudioDriver~~  | non-oo |
+|   | ~~SDL_GetNumAudioDevices~~     | non-oo |
+|   | ~~SDL_GetNumAudioDrivers~~     | non-oo |
 | ☑ | SDL_GetQueuedAudioSize         | AudioDevice::GetQueuedAudioSize() (since SDL-2.0.4) |
 | ☑ | SDL_LoadWAV                    | Wav::Wav() |
 | ☑ | SDL_LoadWAV_RW                 | Wav::Wav() |
