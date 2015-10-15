@@ -15,7 +15,7 @@
 | ☐ | SDL_GL_GetAttribute            | |
 | ☐ | SDL_GL_GetCurrentContext       | |
 | ☐ | SDL_GL_GetCurrentWindow        | |
-| ☐ | SDL_GL_GetDrawableSize         | |
+| ☑ | SDL_GL_GetDrawableSize         | Window::GetDrawableSize(), Window::GetDrawableWidth(), Window::GetDrawableHeight() |
 | ☐ | SDL_GL_GetProcAddress          | |
 | ☐ | SDL_GL_GetSwapInterval         | |
 | ☐ | SDL_GL_LoadLibrary             | |
